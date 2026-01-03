@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "696904622668",
+    "project_id": "gymapp-776c6",
+    "storage_bucket": "gymapp-776c6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:696904622668:android:ee6a7a5def85428fa40ae9",
+        "android_client_info": {
+          "package_name": "com.fitlog"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0qf58zsO5h_jXwzat1pXfxSyyb0wTyi8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
